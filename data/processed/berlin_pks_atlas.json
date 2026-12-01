@@ -1,0 +1,1060 @@
+{
+  "stadt": "Berlin",
+  "kreis_schluessel": "11000",
+  "jahre": [
+    2023,
+    2024,
+    2025
+  ],
+  "einwohner": 3700966,
+  "n_bezirksregionen": 143,
+  "delikte": {
+    "wohnungseinbruch": {
+      "schluessel": "435*00",
+      "straftat": "Wohnungseinbruchdiebstahl §§ 244 Abs. 1 Nr. 3 und Abs. 4,  244a StGB",
+      "atlas_spalte": "wohnraumeinbruch",
+      "hz_mittel": 247.546,
+      "faelle_jahr": 9161.593,
+      "rate_tag": 25.10026,
+      "aq": 0.0881,
+      "versuch_anteil": 0.4591,
+      "atlas_faelle_summe": 9141.3
+    },
+    "fahrraddiebstahl": {
+      "schluessel": "***300",
+      "straftat": "Diebstahl insgesamt von Fahrrädern einschl. unbefugte Ingebrauchnahme",
+      "atlas_spalte": "fahrraddiebstahl",
+      "hz_mittel": 706.566,
+      "faelle_jahr": 26149.752,
+      "rate_tag": 71.64316,
+      "aq": 0.0456,
+      "versuch_anteil": 0.0322,
+      "atlas_faelle_summe": 25121.3
+    },
+    "kfz_diebstahl": {
+      "schluessel": "*50*00",
+      "straftat": "Diebstahl insgesamt an/aus Kraftfahrzeugen",
+      "atlas_spalte": "diebstahlanauskfz",
+      "hz_mittel": 978.966,
+      "faelle_jahr": 36231.198,
+      "rate_tag": 99.26356,
+      "aq": 0.0467,
+      "versuch_anteil": 0.1367,
+      "atlas_faelle_summe": 34253.7
+    },
+    "sachbeschaedigung": {
+      "schluessel": "674000",
+      "straftat": "Sachbeschädigung §§ 303-305a StGB",
+      "atlas_spalte": "sachbeschdigunginsgesamt",
+      "hz_mittel": 1235.679,
+      "faelle_jahr": 45732.073,
+      "rate_tag": 125.29335,
+      "aq": 0.2246,
+      "versuch_anteil": 0.0224,
+      "atlas_faelle_summe": 43790.7
+    }
+  },
+  "bezirksregionen": {
+    "011001": {
+      "name": "Tiergarten Süd",
+      "wohnungseinbruch": 34.33,
+      "fahrraddiebstahl": 305.67,
+      "kfz_diebstahl": 309.67,
+      "sachbeschaedigung": 335.67
+    },
+    "011002": {
+      "name": "Regierungsviertel",
+      "wohnungseinbruch": 31.0,
+      "fahrraddiebstahl": 249.0,
+      "kfz_diebstahl": 223.67,
+      "sachbeschaedigung": 552.0
+    },
+    "011003": {
+      "name": "Alexanderplatz",
+      "wohnungseinbruch": 153.33,
+      "fahrraddiebstahl": 880.0,
+      "kfz_diebstahl": 660.33,
+      "sachbeschaedigung": 1315.0
+    },
+    "011004": {
+      "name": "Brunnenstraße Süd",
+      "wohnungseinbruch": 74.33,
+      "fahrraddiebstahl": 442.67,
+      "kfz_diebstahl": 182.0,
+      "sachbeschaedigung": 420.67
+    },
+    "012005": {
+      "name": "Moabit West",
+      "wohnungseinbruch": 84.0,
+      "fahrraddiebstahl": 279.33,
+      "kfz_diebstahl": 404.67,
+      "sachbeschaedigung": 535.0
+    },
+    "012006": {
+      "name": "Moabit Ost",
+      "wohnungseinbruch": 91.33,
+      "fahrraddiebstahl": 405.0,
+      "kfz_diebstahl": 338.33,
+      "sachbeschaedigung": 643.0
+    },
+    "013007": {
+      "name": "Osloer Straße",
+      "wohnungseinbruch": 63.0,
+      "fahrraddiebstahl": 279.0,
+      "kfz_diebstahl": 406.0,
+      "sachbeschaedigung": 484.33
+    },
+    "013008": {
+      "name": "Brunnenstraße Nord",
+      "wohnungseinbruch": 106.0,
+      "fahrraddiebstahl": 367.33,
+      "kfz_diebstahl": 419.33,
+      "sachbeschaedigung": 668.33
+    },
+    "014009": {
+      "name": "Parkviertel",
+      "wohnungseinbruch": 96.67,
+      "fahrraddiebstahl": 451.0,
+      "kfz_diebstahl": 796.33,
+      "sachbeschaedigung": 470.0
+    },
+    "014010": {
+      "name": "Wedding Zentrum",
+      "wohnungseinbruch": 97.33,
+      "fahrraddiebstahl": 588.0,
+      "kfz_diebstahl": 808.67,
+      "sachbeschaedigung": 678.33
+    },
+    "021001": {
+      "name": "Südliche  Friedrichstadt",
+      "wohnungseinbruch": 68.33,
+      "fahrraddiebstahl": 429.0,
+      "kfz_diebstahl": 637.0,
+      "sachbeschaedigung": 769.67
+    },
+    "022002": {
+      "name": "Tempelhofer Vorstadt",
+      "wohnungseinbruch": 123.0,
+      "fahrraddiebstahl": 910.67,
+      "kfz_diebstahl": 825.67,
+      "sachbeschaedigung": 983.0
+    },
+    "023003": {
+      "name": "Nördliche Luisenstadt",
+      "wohnungseinbruch": 38.67,
+      "fahrraddiebstahl": 256.67,
+      "kfz_diebstahl": 443.67,
+      "sachbeschaedigung": 352.33
+    },
+    "023004": {
+      "name": "Südliche Luisenstadt",
+      "wohnungseinbruch": 71.0,
+      "fahrraddiebstahl": 509.33,
+      "kfz_diebstahl": 885.67,
+      "sachbeschaedigung": 574.0
+    },
+    "024005": {
+      "name": "Karl-Marx-Allee Nord",
+      "wohnungseinbruch": 70.67,
+      "fahrraddiebstahl": 228.0,
+      "kfz_diebstahl": 130.0,
+      "sachbeschaedigung": 256.33
+    },
+    "024006": {
+      "name": "Karl-Marx-Allee Süd",
+      "wohnungseinbruch": 61.67,
+      "fahrraddiebstahl": 301.67,
+      "kfz_diebstahl": 216.67,
+      "sachbeschaedigung": 548.67
+    },
+    "025007": {
+      "name": "Frankfurter Allee Nord",
+      "wohnungseinbruch": 50.33,
+      "fahrraddiebstahl": 282.67,
+      "kfz_diebstahl": 127.0,
+      "sachbeschaedigung": 449.33
+    },
+    "025008": {
+      "name": "Frankfurter Allee Süd FK",
+      "wohnungseinbruch": 95.67,
+      "fahrraddiebstahl": 623.33,
+      "kfz_diebstahl": 360.0,
+      "sachbeschaedigung": 1050.67
+    },
+    "031001": {
+      "name": "Buch",
+      "wohnungseinbruch": 16.67,
+      "fahrraddiebstahl": 57.33,
+      "kfz_diebstahl": 97.67,
+      "sachbeschaedigung": 270.0
+    },
+    "032002": {
+      "name": "Blankenfelde/Niederschönhausen",
+      "wohnungseinbruch": 49.67,
+      "fahrraddiebstahl": 108.33,
+      "kfz_diebstahl": 110.67,
+      "sachbeschaedigung": 210.67
+    },
+    "032003": {
+      "name": "Buchholz",
+      "wohnungseinbruch": 27.0,
+      "fahrraddiebstahl": 54.0,
+      "kfz_diebstahl": 73.67,
+      "sachbeschaedigung": 123.33
+    },
+    "033004": {
+      "name": "Karow",
+      "wohnungseinbruch": 38.67,
+      "fahrraddiebstahl": 54.67,
+      "kfz_diebstahl": 47.67,
+      "sachbeschaedigung": 125.0
+    },
+    "033005": {
+      "name": "Blankenburg/Heinersdorf/Märchenland",
+      "wohnungseinbruch": 42.67,
+      "fahrraddiebstahl": 78.67,
+      "kfz_diebstahl": 97.67,
+      "sachbeschaedigung": 173.67
+    },
+    "034006": {
+      "name": "Schönholz/Wilhelmsruh/Rosenthal",
+      "wohnungseinbruch": 56.0,
+      "fahrraddiebstahl": 60.0,
+      "kfz_diebstahl": 114.0,
+      "sachbeschaedigung": 126.33
+    },
+    "034007": {
+      "name": "Pankow Zentrum",
+      "wohnungseinbruch": 72.33,
+      "fahrraddiebstahl": 337.67,
+      "kfz_diebstahl": 141.0,
+      "sachbeschaedigung": 330.0
+    },
+    "034008": {
+      "name": "Pankow Süd",
+      "wohnungseinbruch": 73.67,
+      "fahrraddiebstahl": 235.67,
+      "kfz_diebstahl": 181.0,
+      "sachbeschaedigung": 309.33
+    },
+    "035009": {
+      "name": "Weißensee",
+      "wohnungseinbruch": 81.0,
+      "fahrraddiebstahl": 277.67,
+      "kfz_diebstahl": 195.0,
+      "sachbeschaedigung": 406.0
+    },
+    "035010": {
+      "name": "Weißensee Ost",
+      "wohnungseinbruch": 35.33,
+      "fahrraddiebstahl": 79.0,
+      "kfz_diebstahl": 111.33,
+      "sachbeschaedigung": 202.33
+    },
+    "036011": {
+      "name": "Prenzlauer Berg Nordwest",
+      "wohnungseinbruch": 35.67,
+      "fahrraddiebstahl": 317.0,
+      "kfz_diebstahl": 118.67,
+      "sachbeschaedigung": 366.67
+    },
+    "036012": {
+      "name": "Prenzlauer Berg Nord",
+      "wohnungseinbruch": 63.33,
+      "fahrraddiebstahl": 314.67,
+      "kfz_diebstahl": 144.33,
+      "sachbeschaedigung": 268.0
+    },
+    "036013": {
+      "name": "Helmholtzplatz",
+      "wohnungseinbruch": 23.67,
+      "fahrraddiebstahl": 255.67,
+      "kfz_diebstahl": 77.67,
+      "sachbeschaedigung": 287.33
+    },
+    "036014": {
+      "name": "Prenzlauer Berg Ost",
+      "wohnungseinbruch": 92.0,
+      "fahrraddiebstahl": 229.0,
+      "kfz_diebstahl": 320.33,
+      "sachbeschaedigung": 449.0
+    },
+    "037015": {
+      "name": "Prenzlauer Berg Südwest",
+      "wohnungseinbruch": 50.67,
+      "fahrraddiebstahl": 311.0,
+      "kfz_diebstahl": 103.33,
+      "sachbeschaedigung": 398.67
+    },
+    "037016": {
+      "name": "Prenzlauer Berg Süd",
+      "wohnungseinbruch": 70.33,
+      "fahrraddiebstahl": 312.67,
+      "kfz_diebstahl": 144.33,
+      "sachbeschaedigung": 316.67
+    },
+    "041001": {
+      "name": "Charlottenburg Nord",
+      "wohnungseinbruch": 55.0,
+      "fahrraddiebstahl": 47.67,
+      "kfz_diebstahl": 315.0,
+      "sachbeschaedigung": 197.0
+    },
+    "042002": {
+      "name": "Heerstraße",
+      "wohnungseinbruch": 53.0,
+      "fahrraddiebstahl": 46.33,
+      "kfz_diebstahl": 154.33,
+      "sachbeschaedigung": 205.33
+    },
+    "042003": {
+      "name": "Westend",
+      "wohnungseinbruch": 104.67,
+      "fahrraddiebstahl": 140.0,
+      "kfz_diebstahl": 361.0,
+      "sachbeschaedigung": 330.67
+    },
+    "043004": {
+      "name": "Schloss Charlottenburg",
+      "wohnungseinbruch": 111.67,
+      "fahrraddiebstahl": 380.0,
+      "kfz_diebstahl": 354.67,
+      "sachbeschaedigung": 570.0
+    },
+    "043005": {
+      "name": "Mierendorffplatz",
+      "wohnungseinbruch": 24.33,
+      "fahrraddiebstahl": 93.67,
+      "kfz_diebstahl": 179.67,
+      "sachbeschaedigung": 216.67
+    },
+    "043006": {
+      "name": "Otto-Suhr-Allee/Kantstraße",
+      "wohnungseinbruch": 148.0,
+      "fahrraddiebstahl": 510.33,
+      "kfz_diebstahl": 547.0,
+      "sachbeschaedigung": 588.0
+    },
+    "044007": {
+      "name": "Grunewald",
+      "wohnungseinbruch": 136.67,
+      "fahrraddiebstahl": 71.33,
+      "kfz_diebstahl": 302.33,
+      "sachbeschaedigung": 264.0
+    },
+    "044008": {
+      "name": "Schmargendorf",
+      "wohnungseinbruch": 109.0,
+      "fahrraddiebstahl": 200.0,
+      "kfz_diebstahl": 253.0,
+      "sachbeschaedigung": 248.67
+    },
+    "045009": {
+      "name": "Halensee",
+      "wohnungseinbruch": 105.0,
+      "fahrraddiebstahl": 234.0,
+      "kfz_diebstahl": 480.67,
+      "sachbeschaedigung": 310.0
+    },
+    "045010": {
+      "name": "Lietzenburger Straße",
+      "wohnungseinbruch": 184.33,
+      "fahrraddiebstahl": 435.67,
+      "kfz_diebstahl": 933.0,
+      "sachbeschaedigung": 738.0
+    },
+    "045011": {
+      "name": "Volkspark Wilmersdorf",
+      "wohnungseinbruch": 147.0,
+      "fahrraddiebstahl": 419.0,
+      "kfz_diebstahl": 511.67,
+      "sachbeschaedigung": 450.33
+    },
+    "051001": {
+      "name": "Hakenfelde",
+      "wohnungseinbruch": 47.0,
+      "fahrraddiebstahl": 67.33,
+      "kfz_diebstahl": 161.67,
+      "sachbeschaedigung": 224.0
+    },
+    "051002": {
+      "name": "Falkenhagener Feld",
+      "wohnungseinbruch": 95.67,
+      "fahrraddiebstahl": 63.33,
+      "kfz_diebstahl": 187.33,
+      "sachbeschaedigung": 272.67
+    },
+    "051003": {
+      "name": "Spandau Mitte",
+      "wohnungseinbruch": 52.0,
+      "fahrraddiebstahl": 166.67,
+      "kfz_diebstahl": 359.67,
+      "sachbeschaedigung": 486.67
+    },
+    "052004": {
+      "name": "Brunsbütteler Damm",
+      "wohnungseinbruch": 61.67,
+      "fahrraddiebstahl": 35.67,
+      "kfz_diebstahl": 138.67,
+      "sachbeschaedigung": 169.0
+    },
+    "052005": {
+      "name": "Heerstraße",
+      "wohnungseinbruch": 74.33,
+      "fahrraddiebstahl": 35.33,
+      "kfz_diebstahl": 234.33,
+      "sachbeschaedigung": 259.0
+    },
+    "052006": {
+      "name": "Wilhelmstadt",
+      "wohnungseinbruch": 79.67,
+      "fahrraddiebstahl": 141.33,
+      "kfz_diebstahl": 299.0,
+      "sachbeschaedigung": 447.67
+    },
+    "053007": {
+      "name": "Haselhorst",
+      "wohnungseinbruch": 45.67,
+      "fahrraddiebstahl": 62.67,
+      "kfz_diebstahl": 205.33,
+      "sachbeschaedigung": 165.67
+    },
+    "053008": {
+      "name": "Siemensstadt",
+      "wohnungseinbruch": 33.0,
+      "fahrraddiebstahl": 62.67,
+      "kfz_diebstahl": 208.33,
+      "sachbeschaedigung": 144.0
+    },
+    "054009": {
+      "name": "Gatow/Kladow",
+      "wohnungseinbruch": 38.33,
+      "fahrraddiebstahl": 28.67,
+      "kfz_diebstahl": 48.0,
+      "sachbeschaedigung": 116.0
+    },
+    "061001": {
+      "name": "Schloßstraße",
+      "wohnungseinbruch": 46.0,
+      "fahrraddiebstahl": 266.33,
+      "kfz_diebstahl": 137.33,
+      "sachbeschaedigung": 212.67
+    },
+    "061002": {
+      "name": "Albrechtstraße",
+      "wohnungseinbruch": 104.0,
+      "fahrraddiebstahl": 224.0,
+      "kfz_diebstahl": 264.67,
+      "sachbeschaedigung": 312.67
+    },
+    "062003": {
+      "name": "Lankwitz",
+      "wohnungseinbruch": 107.33,
+      "fahrraddiebstahl": 111.33,
+      "kfz_diebstahl": 185.67,
+      "sachbeschaedigung": 263.33
+    },
+    "062004": {
+      "name": "Ostpreußendamm",
+      "wohnungseinbruch": 127.33,
+      "fahrraddiebstahl": 133.0,
+      "kfz_diebstahl": 149.0,
+      "sachbeschaedigung": 273.0
+    },
+    "063005": {
+      "name": "Teltower Damm",
+      "wohnungseinbruch": 131.33,
+      "fahrraddiebstahl": 184.33,
+      "kfz_diebstahl": 167.67,
+      "sachbeschaedigung": 266.67
+    },
+    "063006": {
+      "name": "Drakestraße",
+      "wohnungseinbruch": 138.67,
+      "fahrraddiebstahl": 186.0,
+      "kfz_diebstahl": 229.33,
+      "sachbeschaedigung": 380.33
+    },
+    "064007": {
+      "name": "Zehlendorf Südwest",
+      "wohnungseinbruch": 111.67,
+      "fahrraddiebstahl": 137.0,
+      "kfz_diebstahl": 154.0,
+      "sachbeschaedigung": 462.0
+    },
+    "064008": {
+      "name": "Zehlendorf Nord",
+      "wohnungseinbruch": 266.0,
+      "fahrraddiebstahl": 229.0,
+      "kfz_diebstahl": 282.0,
+      "sachbeschaedigung": 449.0
+    },
+    "071001": {
+      "name": "Schöneberg Nordwest",
+      "wohnungseinbruch": 83.0,
+      "fahrraddiebstahl": 392.0,
+      "kfz_diebstahl": 498.67,
+      "sachbeschaedigung": 487.0
+    },
+    "071002": {
+      "name": "Schöneberg Nordost",
+      "wohnungseinbruch": 58.67,
+      "fahrraddiebstahl": 306.0,
+      "kfz_diebstahl": 245.67,
+      "sachbeschaedigung": 331.67
+    },
+    "072003": {
+      "name": "Schöneberg Südwest",
+      "wohnungseinbruch": 61.33,
+      "fahrraddiebstahl": 172.0,
+      "kfz_diebstahl": 182.33,
+      "sachbeschaedigung": 189.0
+    },
+    "072004": {
+      "name": "Schöneberg Südost",
+      "wohnungseinbruch": 47.67,
+      "fahrraddiebstahl": 384.33,
+      "kfz_diebstahl": 247.67,
+      "sachbeschaedigung": 446.33
+    },
+    "073005": {
+      "name": "Friedenau West",
+      "wohnungseinbruch": 69.0,
+      "fahrraddiebstahl": 255.33,
+      "kfz_diebstahl": 116.33,
+      "sachbeschaedigung": 171.0
+    },
+    "073006": {
+      "name": "Friedenau Ost",
+      "wohnungseinbruch": 34.33,
+      "fahrraddiebstahl": 160.67,
+      "kfz_diebstahl": 186.33,
+      "sachbeschaedigung": 205.67
+    },
+    "074007": {
+      "name": "Tempelhof Nord",
+      "wohnungseinbruch": 32.67,
+      "fahrraddiebstahl": 134.67,
+      "kfz_diebstahl": 193.0,
+      "sachbeschaedigung": 260.33
+    },
+    "074008": {
+      "name": "Tempelhof Südwest",
+      "wohnungseinbruch": 53.67,
+      "fahrraddiebstahl": 158.0,
+      "kfz_diebstahl": 369.0,
+      "sachbeschaedigung": 332.67
+    },
+    "074009": {
+      "name": "Tempelhof Südost",
+      "wohnungseinbruch": 31.33,
+      "fahrraddiebstahl": 74.67,
+      "kfz_diebstahl": 308.0,
+      "sachbeschaedigung": 176.67
+    },
+    "075010": {
+      "name": "Mariendorf Nord",
+      "wohnungseinbruch": 64.33,
+      "fahrraddiebstahl": 82.0,
+      "kfz_diebstahl": 259.33,
+      "sachbeschaedigung": 248.0
+    },
+    "075011": {
+      "name": "Mariendorf Süd",
+      "wohnungseinbruch": 58.33,
+      "fahrraddiebstahl": 59.0,
+      "kfz_diebstahl": 171.0,
+      "sachbeschaedigung": 140.67
+    },
+    "076012": {
+      "name": "Marienfelde Nord",
+      "wohnungseinbruch": 61.67,
+      "fahrraddiebstahl": 45.67,
+      "kfz_diebstahl": 111.33,
+      "sachbeschaedigung": 125.67
+    },
+    "076013": {
+      "name": "Marienfelde Süd",
+      "wohnungseinbruch": 23.67,
+      "fahrraddiebstahl": 27.33,
+      "kfz_diebstahl": 84.0,
+      "sachbeschaedigung": 128.67
+    },
+    "076014": {
+      "name": "Lichtenrade Nord",
+      "wohnungseinbruch": 91.33,
+      "fahrraddiebstahl": 25.0,
+      "kfz_diebstahl": 82.33,
+      "sachbeschaedigung": 102.0
+    },
+    "076015": {
+      "name": "Lichtenrade Süd",
+      "wohnungseinbruch": 57.33,
+      "fahrraddiebstahl": 64.33,
+      "kfz_diebstahl": 131.67,
+      "sachbeschaedigung": 213.33
+    },
+    "081001": {
+      "name": "Schillerpromenade",
+      "wohnungseinbruch": 51.67,
+      "fahrraddiebstahl": 363.0,
+      "kfz_diebstahl": 516.67,
+      "sachbeschaedigung": 418.33
+    },
+    "081002": {
+      "name": "Neuköllner Mitte/Zentrum",
+      "wohnungseinbruch": 72.0,
+      "fahrraddiebstahl": 373.67,
+      "kfz_diebstahl": 920.33,
+      "sachbeschaedigung": 627.0
+    },
+    "081003": {
+      "name": "Reuterstraße",
+      "wohnungseinbruch": 63.0,
+      "fahrraddiebstahl": 381.67,
+      "kfz_diebstahl": 762.67,
+      "sachbeschaedigung": 651.67
+    },
+    "081004": {
+      "name": "Rixdorf",
+      "wohnungseinbruch": 61.67,
+      "fahrraddiebstahl": 404.0,
+      "kfz_diebstahl": 582.0,
+      "sachbeschaedigung": 492.33
+    },
+    "081005": {
+      "name": "Köllnische Heide",
+      "wohnungseinbruch": 32.67,
+      "fahrraddiebstahl": 44.0,
+      "kfz_diebstahl": 388.67,
+      "sachbeschaedigung": 362.0
+    },
+    "082006": {
+      "name": "Britz Nord",
+      "wohnungseinbruch": 55.0,
+      "fahrraddiebstahl": 84.0,
+      "kfz_diebstahl": 312.0,
+      "sachbeschaedigung": 229.0
+    },
+    "082007": {
+      "name": "Britz",
+      "wohnungseinbruch": 66.0,
+      "fahrraddiebstahl": 88.67,
+      "kfz_diebstahl": 335.0,
+      "sachbeschaedigung": 285.0
+    },
+    "082008": {
+      "name": "Buckow",
+      "wohnungseinbruch": 70.33,
+      "fahrraddiebstahl": 43.0,
+      "kfz_diebstahl": 194.0,
+      "sachbeschaedigung": 167.0
+    },
+    "083009": {
+      "name": "Gropiusstadt West",
+      "wohnungseinbruch": 52.67,
+      "fahrraddiebstahl": 42.33,
+      "kfz_diebstahl": 195.67,
+      "sachbeschaedigung": 222.67
+    },
+    "083010": {
+      "name": "Gropiusstadt Ost",
+      "wohnungseinbruch": 39.67,
+      "fahrraddiebstahl": 34.33,
+      "kfz_diebstahl": 147.33,
+      "sachbeschaedigung": 260.0
+    },
+    "084011": {
+      "name": "Buckow Nord",
+      "wohnungseinbruch": 24.67,
+      "fahrraddiebstahl": 25.0,
+      "kfz_diebstahl": 120.67,
+      "sachbeschaedigung": 95.67
+    },
+    "084012": {
+      "name": "Rudow",
+      "wohnungseinbruch": 137.67,
+      "fahrraddiebstahl": 77.33,
+      "kfz_diebstahl": 304.0,
+      "sachbeschaedigung": 313.0
+    },
+    "091001": {
+      "name": "Alt-Treptow",
+      "wohnungseinbruch": 33.67,
+      "fahrraddiebstahl": 293.0,
+      "kfz_diebstahl": 234.67,
+      "sachbeschaedigung": 202.33
+    },
+    "091002": {
+      "name": "Plänterwald",
+      "wohnungseinbruch": 47.0,
+      "fahrraddiebstahl": 60.0,
+      "kfz_diebstahl": 157.0,
+      "sachbeschaedigung": 100.67
+    },
+    "091003": {
+      "name": "Baumschulenweg",
+      "wohnungseinbruch": 62.67,
+      "fahrraddiebstahl": 90.0,
+      "kfz_diebstahl": 171.67,
+      "sachbeschaedigung": 207.67
+    },
+    "091004": {
+      "name": "Johannisthal",
+      "wohnungseinbruch": 45.67,
+      "fahrraddiebstahl": 82.67,
+      "kfz_diebstahl": 168.67,
+      "sachbeschaedigung": 187.33
+    },
+    "092005": {
+      "name": "Oberschöneweide",
+      "wohnungseinbruch": 41.0,
+      "fahrraddiebstahl": 170.33,
+      "kfz_diebstahl": 188.33,
+      "sachbeschaedigung": 314.0
+    },
+    "092006": {
+      "name": "Niederschöneweide",
+      "wohnungseinbruch": 38.0,
+      "fahrraddiebstahl": 158.33,
+      "kfz_diebstahl": 127.33,
+      "sachbeschaedigung": 335.67
+    },
+    "092007": {
+      "name": "Adlershof",
+      "wohnungseinbruch": 45.0,
+      "fahrraddiebstahl": 164.33,
+      "kfz_diebstahl": 144.33,
+      "sachbeschaedigung": 263.67
+    },
+    "092008": {
+      "name": "Köllnische Vorstadt/Spindlersfeld",
+      "wohnungseinbruch": 33.67,
+      "fahrraddiebstahl": 60.0,
+      "kfz_diebstahl": 65.33,
+      "sachbeschaedigung": 136.67
+    },
+    "093009": {
+      "name": "Altglienicke",
+      "wohnungseinbruch": 76.67,
+      "fahrraddiebstahl": 89.33,
+      "kfz_diebstahl": 156.33,
+      "sachbeschaedigung": 245.0
+    },
+    "093010": {
+      "name": "Bohnsdorf",
+      "wohnungseinbruch": 43.0,
+      "fahrraddiebstahl": 39.33,
+      "kfz_diebstahl": 136.67,
+      "sachbeschaedigung": 129.33
+    },
+    "093011": {
+      "name": "Grünau",
+      "wohnungseinbruch": 20.67,
+      "fahrraddiebstahl": 82.33,
+      "kfz_diebstahl": 53.0,
+      "sachbeschaedigung": 92.0
+    },
+    "093012": {
+      "name": "Schmöckwitz",
+      "wohnungseinbruch": 8.33,
+      "fahrraddiebstahl": 6.0,
+      "kfz_diebstahl": 12.33,
+      "sachbeschaedigung": 25.33
+    },
+    "094013": {
+      "name": "Köpenick Süd",
+      "wohnungseinbruch": 38.67,
+      "fahrraddiebstahl": 48.67,
+      "kfz_diebstahl": 35.33,
+      "sachbeschaedigung": 81.0
+    },
+    "094014": {
+      "name": "Allende-Viertel",
+      "wohnungseinbruch": 21.0,
+      "fahrraddiebstahl": 57.67,
+      "kfz_diebstahl": 48.67,
+      "sachbeschaedigung": 87.33
+    },
+    "094015": {
+      "name": "Altstadt Köpenick",
+      "wohnungseinbruch": 5.67,
+      "fahrraddiebstahl": 46.0,
+      "kfz_diebstahl": 17.0,
+      "sachbeschaedigung": 82.67
+    },
+    "094016": {
+      "name": "Müggelheim",
+      "wohnungseinbruch": 10.33,
+      "fahrraddiebstahl": 9.0,
+      "kfz_diebstahl": 8.33,
+      "sachbeschaedigung": 30.67
+    },
+    "095017": {
+      "name": "Friedrichshagen",
+      "wohnungseinbruch": 43.67,
+      "fahrraddiebstahl": 144.33,
+      "kfz_diebstahl": 79.67,
+      "sachbeschaedigung": 163.0
+    },
+    "095018": {
+      "name": "Rahnsdorf",
+      "wohnungseinbruch": 21.67,
+      "fahrraddiebstahl": 77.67,
+      "kfz_diebstahl": 34.67,
+      "sachbeschaedigung": 85.67
+    },
+    "095019": {
+      "name": "Dammvorstadt",
+      "wohnungseinbruch": 11.33,
+      "fahrraddiebstahl": 138.0,
+      "kfz_diebstahl": 51.67,
+      "sachbeschaedigung": 149.67
+    },
+    "095020": {
+      "name": "Köpenick Nord",
+      "wohnungseinbruch": 50.33,
+      "fahrraddiebstahl": 85.67,
+      "kfz_diebstahl": 45.0,
+      "sachbeschaedigung": 70.67
+    },
+    "101001": {
+      "name": "Marzahn Nord",
+      "wohnungseinbruch": 37.33,
+      "fahrraddiebstahl": 47.67,
+      "kfz_diebstahl": 169.0,
+      "sachbeschaedigung": 320.0
+    },
+    "101002": {
+      "name": "Marzahn Mitte",
+      "wohnungseinbruch": 124.0,
+      "fahrraddiebstahl": 110.67,
+      "kfz_diebstahl": 520.0,
+      "sachbeschaedigung": 556.33
+    },
+    "101003": {
+      "name": "Marzahn Süd",
+      "wohnungseinbruch": 102.0,
+      "fahrraddiebstahl": 87.33,
+      "kfz_diebstahl": 422.0,
+      "sachbeschaedigung": 433.33
+    },
+    "102004": {
+      "name": "Hellersdorf Nord",
+      "wohnungseinbruch": 71.67,
+      "fahrraddiebstahl": 120.0,
+      "kfz_diebstahl": 253.67,
+      "sachbeschaedigung": 495.33
+    },
+    "102005": {
+      "name": "Hellersdorf Ost",
+      "wohnungseinbruch": 24.33,
+      "fahrraddiebstahl": 63.0,
+      "kfz_diebstahl": 129.33,
+      "sachbeschaedigung": 208.67
+    },
+    "102006": {
+      "name": "Hellersdorf Süd",
+      "wohnungseinbruch": 32.67,
+      "fahrraddiebstahl": 61.67,
+      "kfz_diebstahl": 128.67,
+      "sachbeschaedigung": 252.0
+    },
+    "103007": {
+      "name": "Biesdorf",
+      "wohnungseinbruch": 116.67,
+      "fahrraddiebstahl": 149.0,
+      "kfz_diebstahl": 145.0,
+      "sachbeschaedigung": 206.0
+    },
+    "104008": {
+      "name": "Kaulsdorf",
+      "wohnungseinbruch": 79.33,
+      "fahrraddiebstahl": 53.33,
+      "kfz_diebstahl": 74.0,
+      "sachbeschaedigung": 136.0
+    },
+    "104009": {
+      "name": "Mahlsdorf",
+      "wohnungseinbruch": 133.67,
+      "fahrraddiebstahl": 80.33,
+      "kfz_diebstahl": 81.67,
+      "sachbeschaedigung": 183.67
+    },
+    "111001": {
+      "name": "Malchow, Wartenberg und Falkenberg",
+      "wohnungseinbruch": 21.33,
+      "fahrraddiebstahl": 12.0,
+      "kfz_diebstahl": 19.0,
+      "sachbeschaedigung": 47.33
+    },
+    "111002": {
+      "name": "Neu-Hohenschönhausen Nord",
+      "wohnungseinbruch": 38.0,
+      "fahrraddiebstahl": 60.0,
+      "kfz_diebstahl": 166.33,
+      "sachbeschaedigung": 332.33
+    },
+    "111003": {
+      "name": "Neu-Hohenschönhausen Süd",
+      "wohnungseinbruch": 46.0,
+      "fahrraddiebstahl": 79.0,
+      "kfz_diebstahl": 233.67,
+      "sachbeschaedigung": 362.0
+    },
+    "112004": {
+      "name": "Alt-Hohenschönhausen Nord",
+      "wohnungseinbruch": 61.33,
+      "fahrraddiebstahl": 51.67,
+      "kfz_diebstahl": 166.33,
+      "sachbeschaedigung": 192.67
+    },
+    "112005": {
+      "name": "Alt-Hohenschönhausen Süd",
+      "wohnungseinbruch": 96.67,
+      "fahrraddiebstahl": 160.0,
+      "kfz_diebstahl": 321.33,
+      "sachbeschaedigung": 323.67
+    },
+    "113006": {
+      "name": "Fennpfuhl",
+      "wohnungseinbruch": 72.67,
+      "fahrraddiebstahl": 123.33,
+      "kfz_diebstahl": 288.67,
+      "sachbeschaedigung": 424.33
+    },
+    "113007": {
+      "name": "Alt-Lichtenberg",
+      "wohnungseinbruch": 51.33,
+      "fahrraddiebstahl": 260.0,
+      "kfz_diebstahl": 353.0,
+      "sachbeschaedigung": 445.33
+    },
+    "113008": {
+      "name": "Frankfurter Allee Süd",
+      "wohnungseinbruch": 16.67,
+      "fahrraddiebstahl": 57.33,
+      "kfz_diebstahl": 145.33,
+      "sachbeschaedigung": 257.67
+    },
+    "114009": {
+      "name": "Neu-Lichtenberg",
+      "wohnungseinbruch": 48.0,
+      "fahrraddiebstahl": 294.67,
+      "kfz_diebstahl": 183.0,
+      "sachbeschaedigung": 372.67
+    },
+    "114010": {
+      "name": "Friedrichsfelde Nord",
+      "wohnungseinbruch": 27.0,
+      "fahrraddiebstahl": 87.67,
+      "kfz_diebstahl": 171.0,
+      "sachbeschaedigung": 187.0
+    },
+    "114011": {
+      "name": "Friedrichsfelde Süd",
+      "wohnungseinbruch": 69.33,
+      "fahrraddiebstahl": 106.33,
+      "kfz_diebstahl": 130.33,
+      "sachbeschaedigung": 243.67
+    },
+    "115012": {
+      "name": "Rummelsburger Bucht",
+      "wohnungseinbruch": 17.0,
+      "fahrraddiebstahl": 74.67,
+      "kfz_diebstahl": 36.67,
+      "sachbeschaedigung": 58.67
+    },
+    "115013": {
+      "name": "Karlshorst",
+      "wohnungseinbruch": 80.0,
+      "fahrraddiebstahl": 201.33,
+      "kfz_diebstahl": 66.67,
+      "sachbeschaedigung": 228.67
+    },
+    "121001": {
+      "name": "Ost 1 - Reginhardstraße",
+      "wohnungseinbruch": 50.67,
+      "fahrraddiebstahl": 146.33,
+      "kfz_diebstahl": 303.67,
+      "sachbeschaedigung": 290.33
+    },
+    "121002": {
+      "name": "Ost 2 - Alt-Reinickendorf",
+      "wohnungseinbruch": 60.0,
+      "fahrraddiebstahl": 148.33,
+      "kfz_diebstahl": 438.33,
+      "sachbeschaedigung": 329.67
+    },
+    "122003": {
+      "name": "West 4 - Auguste-Viktoria-Allee",
+      "wohnungseinbruch": 44.0,
+      "fahrraddiebstahl": 103.33,
+      "kfz_diebstahl": 236.33,
+      "sachbeschaedigung": 251.0
+    },
+    "122004": {
+      "name": "West 1 - Tegel-Süd/Flughafensee",
+      "wohnungseinbruch": 42.67,
+      "fahrraddiebstahl": 35.0,
+      "kfz_diebstahl": 210.33,
+      "sachbeschaedigung": 184.67
+    },
+    "122005": {
+      "name": "West 5 - Tegel",
+      "wohnungseinbruch": 15.33,
+      "fahrraddiebstahl": 69.0,
+      "kfz_diebstahl": 53.0,
+      "sachbeschaedigung": 121.67
+    },
+    "124006": {
+      "name": "West 2 - Heiligensee/Konradshöhe",
+      "wohnungseinbruch": 43.67,
+      "fahrraddiebstahl": 52.67,
+      "kfz_diebstahl": 63.67,
+      "sachbeschaedigung": 142.0
+    },
+    "124007": {
+      "name": "Nord 1 - Frohnau/Hermsdorf",
+      "wohnungseinbruch": 127.67,
+      "fahrraddiebstahl": 193.67,
+      "kfz_diebstahl": 140.0,
+      "sachbeschaedigung": 270.0
+    },
+    "125008": {
+      "name": "West 3 - Borsigwalde/Freie Scholle",
+      "wohnungseinbruch": 18.67,
+      "fahrraddiebstahl": 42.0,
+      "kfz_diebstahl": 106.67,
+      "sachbeschaedigung": 129.67
+    },
+    "125009": {
+      "name": "Nord 2 - Waidmannslust/Wittenau/Lübars",
+      "wohnungseinbruch": 72.67,
+      "fahrraddiebstahl": 109.0,
+      "kfz_diebstahl": 218.33,
+      "sachbeschaedigung": 292.33
+    },
+    "126010": {
+      "name": "Rollbergesiedlung",
+      "wohnungseinbruch": 20.0,
+      "fahrraddiebstahl": 19.67,
+      "kfz_diebstahl": 75.0,
+      "sachbeschaedigung": 78.67
+    },
+    "126011": {
+      "name": "MV Nord",
+      "wohnungseinbruch": 23.33,
+      "fahrraddiebstahl": 54.33,
+      "kfz_diebstahl": 172.67,
+      "sachbeschaedigung": 206.67
+    },
+    "126012": {
+      "name": "MV Süd",
+      "wohnungseinbruch": 24.67,
+      "fahrraddiebstahl": 18.33,
+      "kfz_diebstahl": 72.0,
+      "sachbeschaedigung": 81.67
+    }
+  }
+}
